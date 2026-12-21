@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merry Christmas · Open When...</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="snow-canvas" class="snow-canvas" aria-hidden="true"></canvas>
+
+  <div class="page">
+    <header>
+      <div class="holiday-badge">✦ Merry Christmas ✦</div>
+      <h1>Open When...</h1>
+      <p class="subtitle">
+        You are having a terrible day and I'm not present, know that these cards are personally made para ramdam mo na ako nakikipag-usap sayo XD
+      </p>
+    </header>
+
+    <main id="letters-grid" class="letters-grid"></main>
+
+    <footer class="site-footer">
+      <p>✦ Made with holiday warmth &amp; a little purple magic (baptist pero nagsasabi ng magic lol) · Merry Christmas ✦</p>
+    </footer>
+  </div>
+
+  <div id="letter-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="letter-title">
+    <div class="letter-modal">
+      <div class="modal-ribbon"></div>
+      <div class="modal-tag">❅ Snowflake Seal</div>
+      <h2 id="letter-title"></h2>
+      <p id="letter-body"></p>
+      <button id="close-letter-btn" class="primary-btn" type="button">Close Letter</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
